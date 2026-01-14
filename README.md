@@ -44,6 +44,8 @@ Contrary to the initial hypothesis, the Pearson Correlation Coefficient was 0.04
 <img width="1184" height="584" alt="image" src="https://github.com/user-attachments/assets/a4509dde-ca73-4b1a-b74b-650e2c5d3aba" />
 
 
+*The Spotify Popularity Index, often referred to as the Spotify Popularity Score, is a dynamic metric that ranks songs, albums, and artists based on their current level of listener engagement and appeal on the platform. This score, between 0 and 100, encapsulates the recent play counts, frequency, and distribution of listens, offering a snapshot of an entity's current standing within the Spotify universe.
+
 
 6. Final Conclusion
 The data suggests that duration alone is not a driver of popularity. A song's success is more likely tied to genre-specific trends, marketing, and artist reach rather than just being "short." For a music label, this means quality and genre-fit are more important than simply cutting song length to fit streaming algorithms.
