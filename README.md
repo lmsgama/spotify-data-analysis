@@ -1,6 +1,8 @@
 The Spotify Duration Paradox
 Sub-title: Analyzing the relationship between song length and popularity across different genres.
 
+Dataset: https://www.kaggle.com/datasets/zaheenhamidani/ultimate-spotify-tracks-db/data
+
 
 1. Summary
 I investigated whether the "TikTok-ification" of music (the trend of shorter songs) is reflected in Spotify's popularity metrics. Using a dataset of over 200,000 tracks, I performed data cleaning, exploratory data analysis (EDA), and correlation testing.
